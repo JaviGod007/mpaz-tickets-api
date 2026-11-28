@@ -32,19 +32,15 @@ public class ticketEntity {
     @Column(length = 1000)
     private String descripcion;
 
-    // Infraestructura, Tecnología, Mobiliario, Otra
     private String categoria;
 
-    // Ubicación manual dentro de la escuela (sin GPS)
     private String ubicacion;
 
-    // Baja, Media, Alta, Urgente
     private String prioridad;
 
-    // Pendiente, Revisado, Asignado, En proceso, Solucionado, Cerrado, Cancelado
     private String estado;
 
-    // Nombres o códigos ficticios/anonimizados
+    // Nombres o códigos ficticios
     private String solicitante;
     private String asignadoA;
 

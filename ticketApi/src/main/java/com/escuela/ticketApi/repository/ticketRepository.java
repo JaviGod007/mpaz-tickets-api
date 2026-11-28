@@ -11,4 +11,5 @@ public interface ticketRepository extends JpaRepository<ticketEntity, Long> {
     List<ticketEntity> findByCategoriaIgnoreCase(String categoria);
     List<ticketEntity> findBySolicitanteIgnoreCase(String solicitante);
     List<ticketEntity> findByAsignadoAIgnoreCase(String asignadoA);
+    
 }
